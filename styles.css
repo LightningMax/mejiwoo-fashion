@@ -7,6 +7,7 @@
 :root {
   --primary-color: #f7f6f0;
   --secondary-color: #ffffff;
+  --gray-color: #505050;
 
   --text-h1: 48px;
   --text-h2: 32px;
@@ -31,28 +32,68 @@ a {
 }
 
 header {
-  background-color: aqua;
+  background-color: var(--secondary-color);
   padding: 20px 100px;
 }
 
 .header-nav {
   display: flex;
   justify-content: space-between;
+  align-items: center;
 }
 
-.header-nav ul {
+.nav-links {
   display: flex;
   list-style: none;
   gap: 60px;
 }
 
+.nav-options {
+  display: flex;
+  list-style: none;
+  gap: 26px;
+}
+
 .header-nav ul a {
   text-decoration: none;
-  color: black;
+  color: var(--gray-color);
+}
+
+.header-nav ul a::after {
 }
 
 .logo {
   display: flex;
   flex-direction: column;
   text-align: center;
+}
+
+#hero {
+  background-color: var(--primary-color);
+  height: 800px;
+}
+
+.search {
+  display: flex;
+  position: relative;
+}
+
+.search input {
+  height: 28px;
+  padding-left: 10px;
+  border-radius: 10px;
+  border: none;
+  background-color: var(--primary-color);
+}
+
+.search-button button {
+  position: absolute;
+  right: 10px;
+  top: 5px;
+  background: none;
+  border: none;
+}
+
+.icon {
+  cursor: pointer;
 }

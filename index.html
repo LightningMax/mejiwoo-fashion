@@ -15,7 +15,7 @@
   <body>
     <header>
       <nav class="header-nav">
-        <ul>
+        <ul class="nav-links">
           <li><a href="#">Home</a></li>
           <li><a href="#">Product</a></li>
           <li><a href="#">Categories</a></li>
@@ -25,12 +25,34 @@
           <span>MEJIWOO</span>
           <span>미지우</span>
         </div>
-        <ul>
-          <li><div class="search-bar"></div></li>
-          <li><img src="assets/icons/cart-icon.svg" alt="" srcset="" /></li>
-          <li><img src="assets/icons/user-icon.svg" alt="" /></li>
+        <ul class="nav-options">
+          <li>
+            <form class="search" action="" method="get">
+              <input type="search" name="" id="" placeholder="Search" />
+              <div class="search-button">
+                <button type="submit">
+                  <img
+                    class="icon"
+                    src="assets/icons/search-icon.svg"
+                    alt=""
+                    srcset=""
+                  />
+                </button>
+              </div>
+            </form>
+          </li>
+          <li>
+            <img
+              class="icon"
+              src="assets/icons/cart-icon.svg"
+              alt=""
+              srcset=""
+            />
+          </li>
+          <li><img class="icon" src="assets/icons/user-icon.svg" alt="" /></li>
         </ul>
       </nav>
     </header>
+    <section id="hero"></section>
   </body>
 </html>
