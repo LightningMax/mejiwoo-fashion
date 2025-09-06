@@ -31,6 +31,18 @@ a {
   font-family: "Inter";
 }
 
+h1 {
+  font-size: var(--text-h1);
+}
+
+h2 {
+  font-size: var(--text-h2);
+}
+
+p {
+  font-size: var(--text-p);
+}
+
 header {
   background-color: var(--secondary-color);
   padding: 20px 100px;
@@ -59,18 +71,10 @@ header {
   color: var(--gray-color);
 }
 
-.header-nav ul a::after {
-}
-
 .logo {
   display: flex;
   flex-direction: column;
   text-align: center;
-}
-
-#hero {
-  background-color: var(--primary-color);
-  height: 800px;
 }
 
 .search {
@@ -96,4 +100,42 @@ header {
 
 .icon {
   cursor: pointer;
+}
+
+#hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--primary-color);
+}
+
+#hero .left,
+#hero .right {
+  display: inherit;
+  gap: 20px;
+}
+
+#hero .mid {
+  display: inherit;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#hero h2 {
+  text-align: center;
+}
+
+#hero .mid p {
+  width: 60%;
+  height: auto;
+  text-align: center;
+}
+
+#hero p::before {
+  content: "";
+  display: block;
+  height: 1px;
+  margin: 10px 0;
+  background-color: black;
 }
