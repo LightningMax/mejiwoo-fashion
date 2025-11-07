@@ -183,3 +183,26 @@ header {
   border: none;
   cursor: pointer;
 }
+
+#best-seller-section h2 {
+  text-align: center;
+  font-size: var(--text-h1);
+  margin: 60px 0;
+}
+
+.best-seller-container {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.best-seller-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.best-seller-item figure {
+  margin-bottom: 10px;
+}
